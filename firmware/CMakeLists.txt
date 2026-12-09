@@ -127,7 +127,7 @@ pico_add_extra_outputs(remapper)
 # hardware). The web tool's RGB565 presets are board-agnostic; only this flag
 # differs per board. It is applied to remapper_dual_a further below as well. ---
 option(RGB_LED_ENABLED "Drive onboard WS2812 RGB LED output on GP22" ON)
-option(RGB_LED_GRB "Onboard WS2812 uses GRB byte order (TENSTER RP2350 USB)" OFF)
+option(RGB_LED_GRB "Onboard WS2812 uses GRB byte order (TENSTER RP2350 USB)" ON)
 if(RGB_LED_ENABLED)
     pico_generate_pio_header(remapper ${CMAKE_CURRENT_LIST_DIR}/src/ws2812.pio)
     target_compile_definitions(remapper PUBLIC RGB_LED_ENABLED RGB_LED_PIN=22)
