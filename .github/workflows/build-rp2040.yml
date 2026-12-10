@@ -26,6 +26,7 @@ jobs:
           git -C pico-sdk submodule update --init lib/cyw43-driver lib/lwip lib/btstack
         working-directory: ./firmware
       - name: Build
+        # Build only pico2-led. This is changed target to "TENSTAR RP2350-USB" in CMakeLists.txt.
         run: |
           mkdir build-pico2-led
           cd build-pico2-led
